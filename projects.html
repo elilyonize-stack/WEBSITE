@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <style>
+        body {
+            font-family: 'book antiqua', sans-serif;
+            background: #f1b9d5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background: #c250af;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 700px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .project {
+            margin-bottom: 25px;
+        }
+        .project a {
+            color: #c250af;
+            text-decoration: none;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h1 style="color:#c250af; text-align:center;">My Projects</h1>
+
+        <div class="project">
+            <h2>Personal Portfolio</h2>
+            <p>A simple website showing my skills and projects.</p>
+          
+        </div>
+
+<div class="project">
+  <h2>Birthday Invitation Design</h2>
+  <button onclick="this.nextElementSibling.style.display='block'; this.style.display='none';">
+    View
+  </button>
+  <img src="invitation.jpg" alt="Birthday Invitation" class="project-img" style="display:none;">
+</div>
+
+<div class="project">
+  <h2>Social Media Post</h2>
+  <button onclick="this.nextElementSibling.style.display='block'; this.style.display='none';">
+    View
+  </button>
+  <img src="socialpost.jpg" alt="Social Media Post" class="project-img" style="display:none;">
+</div>
+        <div class="project">
+            <h2>To-Do List App</h2>
+            <p>An interactive to-do list made with HTML, CSS, and JavaScript.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project">
+            <h2>Weather App</h2>
+            <p>A simple app that fetches weather data using a free API.</p>
+            <a href="#">View Project</a>
+        </div>
+    </div>
+
+</body>
+</html>

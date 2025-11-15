@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <style>
+    .top-left-img {
+  position: absolute;
+  top: 47px;
+  left: 20px;
+  width: 200px;        /* adjust size as needed */
+  height: 280px;
+  border-radius: 10px; /* optional rounded corners */
+  object-fit: cover;
+  border: 2px solid #009e9e;
+}
+    body {
+      
+
+      font-family: 'book antiqua', sans-serif;
+      margin: 0;
+      padding: 0;
+      /* Add your background image here */
+      background-image: url('background.jpg');
+      background-size: cover;   /* Makes image cover whole page */
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      color: #c250af;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+ nav {
+      background: #c250af;
+      padding: 10px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      text-align: center;
+    }
+
+    nav {
+      background: #c250af;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    /* The “bubble” */
+    .bubble {
+      width: 200px;          /* Bigger bubble */
+      height: 200px;
+      border-radius: 50%;    /* Makes it circular */
+      overflow: hidden;      /* Makes image fit inside circle */
+      border: 4px solid #c250af;
+      margin: 0 auto 20px;   /* Centered with margin below */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .bubble img {
+      width: 900%;           /* Image fills the bubble */
+      height: 100%;
+      object-fit:cover;     /* Crops image nicely */
+    }
+
+    h1 {
+      color: #c250af;
+    
+    }
+       h1 {
+      font-size: 48px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* makes text pop */
+    }
+
+    p {
+      font-size: 24px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+.mini-card {
+  display: inline-block;
+  text-align: center;
+  margin: 10px;
+}
+
+
+    .mini-card img {
+  position: absolute;
+  top: 202px;
+  right: 120px;
+  width: 150px;        /* adjust size as needed */
+  height: 150px;
+  border-radius: 10px; /* optional rounded corners */
+  object-fit: cover;
+  border: 2px solid #c250af;
+}
+
+ 
+  </style>
+</head>
+<body>
+<img src="jeans.jpg" alt="Top Left" class="top-left-img">
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h1>About Me</h1>
+<div class="mini-card">
+  <img src="fav.jpg" alt="Fun Pic">
+  <p>I love the beach 🌊</p>
+   
+</div>
+    <!-- Bubble with image -->
+    <div class="bubble">
+      <img src="beach.jpg">
+    </div>
+
+    <p>Hi! I’m Myisha! I’m passionate about creating projects and learning new skills, and I love sharing what I make. 
+        When I’m not building or designing, you’ll probably find me exploring hobbies or enjoying my favorite treats.</p>
+  </div>
+
+</body>
+</html>
